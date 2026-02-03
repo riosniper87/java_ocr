@@ -1,0 +1,48 @@
+# Git ignore for Java OCR project
+
+# Build outputs
+target/
+build/
+out/
+*.class
+*.jar
+*.war
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.code-workspace
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+hs_err_pid*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*~
+
+# Test images (optional - uncomment if you don't want to include test images)
+# *.jpg
+# *.png
+# *.jpeg
+
+# Tessdata (not used in ONNX version)
+tessdata/
+
+# Old/backup model files
+korean_models/
+*.bak
+
+# Dependency cache
+.m2/
